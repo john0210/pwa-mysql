@@ -15,4 +15,6 @@ SELECT * FROM employees WHERE	`name` = '주정웅';
 -- INDEX 삭제
 ALTER TABLE employees
 DROP INDEX idx_employees_name
-;	
+;
+
+ 	 	
